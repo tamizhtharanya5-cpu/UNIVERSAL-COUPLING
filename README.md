@@ -42,3 +42,5 @@ REG NO.: 212224250018
 **5. Result**
 
 Thus, the universal coupling was successfully assembled and dismantled, and its construction and working principle were studied.
+<img width="1911" height="1015" alt="image" src="https://github.com/user-attachments/assets/e2778b62-3ac0-4e1e-af3e-cebce10ee257" />
+
